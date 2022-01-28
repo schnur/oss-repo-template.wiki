@@ -5,7 +5,6 @@ i. I'll like to explore problems that have to do with AI, Webdev, or Gamedev due
 ii. Wrathskeller - video game by Frank Matranga
     https://github.com/witcher3map/witcher3map interactive map for witcher 3
     
+iii. Pytorch, Angular, Godot
 
-iii.
-
-iv. 
+iv. A well-documented project that has at least the basics but can easily be added to form other contributors. 
